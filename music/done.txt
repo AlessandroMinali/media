@@ -1,14 +1,3 @@
-Addison Rae - 2025 - Addison
-Amaia Miranda - 2024 - Mientras vivas brillas
-Annahstasia - 2025 - Tether - Be Kind
-aya - 2025 - hexed!
-Bad Bunny - 2018 - X 100pre
-Black Dresses - 2022 - Forget Your Own Face
-Blawan - 2025 - SickElixir
-Chief Keef - 2024 - Almighty So 2
-D'Angelo - 1995 - Brown Sugar
-DORIS - 2024 - Ultimate Love Songs Collection
-Elliot Smith - 2000 - Figure 8
 2Pac - 1996 - All Eyez on Me
 50 Cent - 2003 - Get Rich or Die Tryin'
 700 Bliss - 2022 - Nothing to Declare
@@ -24,6 +13,7 @@ Absu - 2011 - Abzu
 Action Bronson and the Alchemist - 2012 - Rare Chandeliers
 Actress - 2022 - Ghettoville
 Adam Green - 2010 - Minor Love
+Addison Rae - 2025 - Addison
 Adeem the Artist - 2022 - White Trash Revelry
 Adele - 2021 - 30
 Adia Victoria - 2021 - A Southern Gothic
@@ -55,6 +45,7 @@ Alvvays - 2014 - Alvvays - Archie, Marry Me
 Alvvays - 2017 - Antisocialites
 Alvvays - 2022 - Blue Rev
 Amaarae - 2023 - Fountain Baby
+Amaia Miranda - 2024 - Mientras vivas brillas
 Amber Mark - 2022 - Three Dimensions Deep
 American Football - 2014 - American Football
 American Football - 2016 - American Football LP2
@@ -92,6 +83,7 @@ Animal Collective - 2021 - Crestone
 Anita Baker - 1986 - Rapture
 Anna B Savage - 2023 - in|FLUX - The Ghost
 Anna von Hausswolff - 2018 - Dead Magic
+Annahstasia - 2025 - Tether - Be Kind
 ANOHNI and the Johnsons - 2023 - My Back Was a Bridge for You to Cross
 Apathy - 2014 - Connecticut Casual - Connecticut Casual (Instrumental)
 Aphex Twin - 1995 - ..I Care Because You Do - Alberto Balsalm
@@ -127,8 +119,10 @@ Ashley McBryde - 2022 - Presents: Lindeville
 Astrid Sonne - 2024 - Great Doubt
 Autechre - 2013 - Exai
 Avalon Emerson - 2023 - & the Charm
+aya - 2025 - hexed!
 Baby Keem - 2021 - The Melodic Blue
 Backxwash - 2020 - God Has Nothing to Do With This Leave Him Out of It
+Bad Bunny - 2018 - X 100pre - Tenemos Que Hablar
 Bad Bunny - 2022 - Un Verano Sin Ti - Tití me preguntó
 BADBADNOTGOOD - 2011 - BBNG
 BADBADNOTGOOD - 2012 - BBNG2
@@ -191,6 +185,7 @@ Black Country, New Road - 2022 - Ants From Up There - Intro
 Black Country, New Road - 2022 - Snow Globes - Snow Globes
 Black Dresses - 2020 - Peaceful as Hell
 Black Dresses - 2021 - Forever in Your Heart
+Black Dresses - 2022 - Forget Your Own Face
 Black Flag - 1981 - Damaged
 black midi - 2019 - Schlagenheim
 black midi - 2021 - Cavalcade
@@ -202,6 +197,7 @@ Black Sabbath - 1971 - Master of Reality
 Black Thought & Danger Mouse - 2022 - Cheat Codes - Sometimes
 Bladee & Ecco2k - 2022 - Crest
 Bladee - 2024 - COLD VISIONS
+Blawan - 2025 - SickElixir
 Bleachers - 2014 - Strange Desire - Take Me Away
 Bleachers - 2015 - Terrible Thrills Vol. 2 - Rollercoaster
 Bleachers - 2017 - Gone Now
@@ -316,6 +312,7 @@ Cheekface - 2024 - It's Sorted
 Chelsea Wolfe - 2011 - Ἀποκάλυψις
 Chelsea Wolfe - 2013 - Pain Is Beauty
 Chelsea Wolfe - 2015 - Abyss
+Chief Keef - 2024 - Almighty So 2
 Chloe x Halle - 2021 - Ungodly Hour
 CHON - 2013 - Newborn Sun
 CHON - 2014 - Woohoo!
@@ -336,11 +333,11 @@ clipping. - 2018 - Face
 clipping. - 2018 - Splendor & Misery
 clipping. - 2019 - There Existed an Addiction to Blood
 clipping. - 2020 - Visions of Bodies Being Burned - Something Underneath
-clipping. - 2022 - Wriggle (Expanded)
 clipping. - 2022 - REMXNG 2.1
 clipping. - 2022 - REMXNG 2.2
 clipping. - 2022 - REMXNG 2.3
 clipping. - 2022 - REMXNG 2.4
+clipping. - 2022 - Wriggle (Expanded)
 clipping. - 2025 - Dead Channel Sky Plus
 Cloak - 2022 - 111
 Cloud Nothings - 2012 - Attack On Memory
@@ -379,6 +376,7 @@ Curtis Mayfield - 1972 - Super Fly
 Cyndi Lauper - 1983 - She's So Unusual
 Czarface - 2015 - Every Hero Needs a Villain
 Cécile McLorin Salvant - 2022 - Ghost Song
+D'Angelo - 1995 - Brown Sugar
 D'Angelo - 2000 - Voodoo
 D'Angelo and The Vanguard - 2014 - Black Messiah
 Da Mafia 6ix - 2013 - 6ix Commandments
@@ -483,6 +481,7 @@ Dope Body - 2014 - Lifer
 Dope Body - 2020 - Home Body
 Dorian Electra - 2019 - Flamboyant
 Dorian Electra - 2020 - My Agenda
+DORIS - 2024 - Ultimate Love Songs Collection
 Dr. Dre - 1992 - The Chronic
 Dr. John - 1968 - Gris-Gris
 Drake & PartyNextDoor - 2025 - $ome $exy $ongs 4 U
@@ -510,6 +509,7 @@ Ed Harrison - 2022 - Valley
 Ed Harrison - 2023 - Lucky
 Eiafuawn - 2006 - Birds in the Ground
 Elder - 2017 - Reflections of a Floating World
+Elliot Smith - 2000 - Figure 8
 Elliott Smith - 1997 - Either/Or
 Elton John - 1972 - Honky Château - Rocket Man
 Elton John - 1973 - Goodbye Yellow Brick Road - Sweet Painted Lady
@@ -1004,6 +1004,8 @@ Maggie Rogers - 2017 - Now That the Light is Fading
 Maggie Rogers - 2019 - Heard it in a Past Life - Alaska
 Maggie Rogers - 2020 - Notes from the Archive: Recordings 2011-2016 (With Commentary) - Resonant Body
 Magic Kids - 2010 - Memphis - Hey Boy
+Maisie Peters - 2021 - You Signed Up For This
+Maisie Peters - 2023 - The Good Witch
 Makaya McCraven - 2022 - In These Times
 Malibu Ken - 2019 - Malibu Ken
 Mandy, Indiana - 2023 - i've seen a way - Love Theme
@@ -1020,8 +1022,6 @@ Marvin Gaye - 1978 - Here, My Dear
 Mary J. Blige - 1989 - My Life
 Mary J. Blige - 1992 - What's the 411?
 Mary Lattimore - 2023 - Silver Ladders
-Maisie Peters - 2021 - You Signed Up For This
-Maisie Peters - 2023 - The Good Witch
 Mass Of The Fermenting Dregs - 2009 - ワールドイズユアーズ - このスピードの先へ
 Massive Attack - 1991 - Blue Lines
 Massive Attack - 1998 - Mezzanine
