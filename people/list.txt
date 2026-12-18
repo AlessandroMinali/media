@@ -53,6 +53,8 @@ Masaaki Yuasa
 Ryusuke Hamaguchi
 Satoshi Kon
 Yasujirō Ozu
+_kiwi
+Taika Waititi
 _korean
 Bong Joon-ho
 Chan-wook Park
@@ -66,10 +68,11 @@ _spanish
 Pedro Almodóvar
 _swedish
 Ruben Östlund
-_kiwi
-Taika Waititi
+
 _ukrainian
 Mstyslav Chernov
+_vietnamese
+Tran Anh Hung
 
 AUTHORS
 Douglas Hofstadter
